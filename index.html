@@ -1,93 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Cards Website</title>
 
-    <style>
-        body{
-            margin:0;
-            font-family: Arial, Helvetica, sans-serif;
-            background:#0f172a;
-            color:white;
-        }
+<style>
 
-        nav{
-            display:flex;
-            justify-content:space-between;
-            align-items:center;
-            padding:15px 40px;
-            background:#020617;
-        }
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+}
 
-        nav h2{
-            color:#38bdf8;
-        }
+/* Navbar */
 
-        nav ul{
-            display:flex;
-            list-style:none;
-            gap:20px;
-        }
+nav{
+    background:#020617;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
 
-        nav ul li{
-            cursor:pointer;
-        }
+nav h2{
+    color:#38bdf8;
+}
 
-        .hero{
-            height:80vh;
-            display:flex;
-            flex-direction:column;
-            justify-content:center;
-            align-items:center;
-            text-align:center;
-        }
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
 
-        .hero h1{
-            font-size:50px;
-            margin-bottom:10px;
-        }
+nav ul li{
+    cursor:pointer;
+}
 
-        .hero p{
-            color:#94a3b8;
-            margin-bottom:20px;
-        }
+/* Cards Section */
 
-        button{
-            padding:10px 25px;
-            border:none;
-            background:#38bdf8;
-            color:black;
-            font-size:16px;
-            border-radius:6px;
-            cursor:pointer;
-        }
+.container{
+    padding:50px;
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
 
-        button:hover{
-            background:#0ea5e9;
-        }
-    </style>
+.card{
+    background:#020617;
+    padding:25px;
+    width:250px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#38bdf8;
+}
+
+.card p{
+    color:#94a3b8;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    margin-top:40px;
+}
+
+</style>
 </head>
 
 <body>
 
-    <nav>
-        <h2>MyWebsite</h2>
+<nav>
+    <h2>RaviDev</h2>
 
-        <ul>
-            <li>Home</li>
-            <li>About</li>
-            <li>Projects</li>
-            <li>Contact</li>
-        </ul>
-    </nav>
+    <ul>
+        <li>Home</li>
+        <li>Services</li>
+        <li>Projects</li>
+        <li>Contact</li>
+    </ul>
+</nav>
 
-    <section class="hero">
-        <h1>Hello Ravi 👋</h1>
-        <p>This is my first simple HTML website</p>
-        <button>Explore More</button>
-    </section>
+
+<section class="container">
+
+<div class="card">
+<h3>Web Design</h3>
+<p>I create modern website designs using HTML CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>React Apps</h3>
+<p>I build interactive applications using React framework.</p>
+</div>
+
+<div class="card">
+<h3>UI Design</h3>
+<p>Clean and professional user interface designs.</p>
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 Ravi Developer | All Rights Reserved</p>
+</footer>
 
 </body>
 </html>
